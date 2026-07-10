@@ -5,12 +5,11 @@ I'm **gominokouhai** or **pajh** or **Paj**, or pretty much anything you like re
 I do some random code fuckery every now and again.
 
 Currently teaching myself:
-- Kotlin
-- PHP
-- Python
-- GDScript
-- inform 6
+- PHP, python, and XAMP
 - Github itself
+- Kotlin
+- GDScript
+- inform 6 and punyInform
 
 Yes, I have difficulty concentrating on one specific thing. But I'm having fun.
 
