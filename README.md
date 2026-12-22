@@ -6,9 +6,8 @@ I do some random code fuckery every now and again.
 
 Currently teaching myself:
 - PHP, python, and XAMP
-- Github itself
-- Kotlin
-- GDScript
+- git itself, while transitioning from Github to Codeberg
+- Kotlin, maybe
 - inform 6 and punyInform
 
 Yes, I have difficulty concentrating on one specific thing. But I'm having fun.
